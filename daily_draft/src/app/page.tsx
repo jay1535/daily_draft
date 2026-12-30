@@ -1,8 +1,13 @@
-import Image from "next/image";
-
 export default function Home() {
   return (
-    <>
-    Lumina</>
+    <main className="flex min-h-screen flex-col items-center justify-center bg-black px-6 text-center">
+      <h1 className="text-5xl font-bold tracking-tight sm:text-7xl">
+        <span className="text-white">Daily</span>
+        <span className="text-orange-500">Draft</span>
+      </h1>
+      <h2 className="mt-4 text-xl font-medium tracking-wide text-zinc-400 sm:text-2xl">
+        Coming Soon
+      </h2>
+    </main>
   );
 }

@@ -17,13 +17,13 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: "Lumina", template: "%s · Lumina" },
+  title: { default: "DailyDraft", template: "%s · DailyDraft" },
   description:
     "A calmer place for technology. Stories on engineering, design, product, and the tools people actually finish.",
   openGraph: {
-    siteName: "Lumina",
+    siteName: "DailyDraft",
     type: "website",
-    title: "Lumina",
+    title: "DailyDraft",
     description: "A calmer place for technology.",
   },
   twitter: { card: "summary_large_image" },
