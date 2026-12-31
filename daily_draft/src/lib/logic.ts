@@ -321,6 +321,7 @@ export type Recommendable = {
   tags: readonly { name: string; slug: string }[];
 };
 
+
 export type Recommendation<T> = { story: T; reason: string };
 
 export function recommend<T extends Recommendable>(
@@ -445,3 +446,12 @@ export function draftKeyPoints(text: string, limit = 3): string[] {
     clip(leads[Math.round(index * step)]!, 220),
   );
 }
+export function publicWhere(now: Date) {
+    return {
+      status: "PUBLISHED" as const,
+      OR: [
+        { scheduledAt: null },
+        { scheduledAt: { lte: now } },
+      ],
+    };
+  }
